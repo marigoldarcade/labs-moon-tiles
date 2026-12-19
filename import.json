@@ -1,0 +1,25 @@
+{
+ "format": 1,
+ "name": "moon-photo",
+ "world": "moon",
+ "layer": "photo",
+ "parts": [
+  {
+   "file": "moon-photo.zip.part00",
+   "bytes": 94371840
+  },
+  {
+   "file": "moon-photo.zip.part01",
+   "bytes": 94371840
+  },
+  {
+   "file": "moon-photo.zip.part02",
+   "bytes": 94371840
+  },
+  {
+   "file": "moon-photo.zip.part03",
+   "bytes": 78148515
+  }
+ ],
+ "sha256": "84d8ba4405b815c4bc17507f163d7794ef31cb9951f41cbbc40b971de3f74e41"
+}
